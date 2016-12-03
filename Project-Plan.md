@@ -1,6 +1,25 @@
-1. Description
-2. Main Functionality
-3. Project Approachs
-4. Orgnanization
-5. Communication
-6. Risks
+# 1. Description# 
+Project's objective is to build an automated scanner, which scans given LAN for new and unidentified hosts.
+
+Code is made for Raspbian.
+- linux script
+- Python
+- mySql
+- php
+- C
+
+#2. Main Functionality#
+Scanner
+CMDB
+Situation Room
+Management Panel
+Control Lights
+#3. Project Approachs#
+Spiral
+#4. Orgnanization#
+Group of three
+cybersoturi
+agent35
+#5. Communication#
+
+#6. Risks#
