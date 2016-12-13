@@ -2,7 +2,7 @@
 Project's objective is to build an automated scanner, which scans given LAN for new and unidentified hosts.
 
 Code is made for Raspbian.
-- linux script
+- [linux script](http://linuxcommand.org/writing_shell_scripts.php)
 - Python
 - mySql
 - php
