@@ -9,11 +9,12 @@ Code is made for Raspbian.
 - C
 
 #2. Main Functionality#
-Scanner
-CMDB
-Situation Room
-Management Panel
-Control Lights
+- Scanner
+- CMDB
+- Situation Room
+- Management Panel
+- Control Lights
+- Logic controller
 #3. Project Approachs#
 Spiral
 #4. Orgnanization#
