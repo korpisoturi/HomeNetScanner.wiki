@@ -24,10 +24,11 @@ Spiral
 
 #4. Orgnanization#
 Group of three
-cybersoturi
-agent35
+1. cybersoturi
+1. agent35
+1. alumiini
 
 #5. Communication#
-Everything at [github.com](https://github.com/cybersoturi/HomeNetScanner.
+Everything at [github.com](https://github.com/cybersoturi/HomeNetScanner).
 
 #6. Risks#
