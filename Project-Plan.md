@@ -1,26 +1,33 @@
 # 1. Description# 
 Project's objective is to build an automated scanner, which scans given LAN for new and unidentified hosts.
 
+## Technologies
 Code is made for Raspbian.
-- [linux script](http://linuxcommand.org/writing_shell_scripts.php)
-- Python
-- mySql
-- php
-- C
+* [linux script](http://linuxcommand.org/writing_shell_scripts.php)
+* Python
+* mySql
+* php
+* C
+
+## Tools
+- [nmap](https://nmap.org/book/man.html)
 
 #2. Main Functionality#
-- Scanner
-- CMDB
-- Situation Room
-- Management Panel
-- Control Lights
-- Logic controller
+## Scanner
+## CMDB
+## Situation Room
+## Management Panel
+## Control LightsLogic controller
+
 #3. Project Approachs#
 Spiral
+
 #4. Orgnanization#
 Group of three
 cybersoturi
 agent35
+
 #5. Communication#
+Everything at [github.com](https://github.com/cybersoturi/HomeNetScanner.
 
 #6. Risks#
