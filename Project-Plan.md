@@ -1,4 +1,4 @@
-# 1. Description# 
+# 1. Description#
 Project's objective is to build an automated scanner, which scans given LAN for new and unidentified hosts.
 
 ## Technologies
