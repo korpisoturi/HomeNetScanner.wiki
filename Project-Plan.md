@@ -18,7 +18,7 @@ Code is made for Raspbian.
 ## Situation Room
 ## Management Panel
 ## Control LightsLogic controller
-
+![Architecture](https://4.bp.blogspot.com/-OmjSzgJJ2MY/WFbY_tWtjWI/AAAAAAAAAks/6-xu0G0LcYQOB7aKVPXRLZg5Z4L8KDRKQCLcB/s320/architecture.jpg)
 #3. Project Approachs#
 Spiral
 
