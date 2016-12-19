@@ -2,6 +2,6 @@ Tested functionality: Scan
 Test date
 Tester
 
-Tests
+## Tests
 1. Running scan tests in lab environment and comparing results 
-2. Add device to new environment, run test and compare results
+1. Add device to new environment, run test and compare results
