@@ -1,16 +1,13 @@
 Tested functionality: Scan, BasicScan.sh test
 
-Mitä ohjelman on tarkoitus tehdä:
-- tunnistaa LAN
-- skannaa LAN
-- tekee listan, jossa IPt ja MACt
+The purpose of the program:
+- identify the LAN
+- scan the LAN hosts
+- make a list of hosts: IP & MAC
 
-Tarkisistetaan koodin versio.
-
-Testissä pitää verifioida tulos. Tehdään rinnakkainen Genmap skanni. Tähän tarvitaan stabiili labraverkko. 
-
-Sen lisäksi testataan myös toimiiko tuotantoverkossa. 
-
-Testataan toiminnallisuutta "rikkonaisilla syötteillä".
-
+Testing
+- Check the version number
+- Verify the result with other scan. A stable laboratory net with different hosts is needed.
+- Check the result in normal LAN
+- Check the functionality with broken input (broken IP, broken MAC)
 
