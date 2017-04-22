@@ -4,7 +4,7 @@ Project's objective is to build an automated scanner, which scans given LAN for 
 ## Technologies
 Code is made for Raspbian.
 * [linux script](http://linuxcommand.org/writing_shell_scripts.php)
-* Python
+* (Python)
 * mySql
 * php
 * C
