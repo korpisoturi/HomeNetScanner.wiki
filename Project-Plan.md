@@ -14,6 +14,7 @@ Code is made for Raspbian.
 
 #2. Main Functionality#
 ## Scanner
+Identifies host's IPv4 address. Resolves netmask (/24 or smaller). Scans the net and makes a list of found IPs and MAC addresses.
 ## CMDB
 ## Situation Room & Management Panel
 ## Control Lights
