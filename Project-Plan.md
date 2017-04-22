@@ -16,9 +16,23 @@ Code is made for Raspbian.
 ## Scanner
 Identifies host's IPv4 address. Resolves netmask (/24 or smaller). Scans the net and makes a list of found IPs and MAC addresses.
 ## CMDB
+ID (key)
+MAC address
+IPV4 address
+host name (optional)
+operating system (optional)
+
 ## Situation Room & Management Panel
+
 ## Control Lights
+green, yellow, red
+green, nothing to report
+yellow, scanning/stand by
+red, unknown host/mac found
 ## Logic controller
+
+
+
 ![Architecture](https://4.bp.blogspot.com/-OmjSzgJJ2MY/WFbY_tWtjWI/AAAAAAAAAks/6-xu0G0LcYQOB7aKVPXRLZg5Z4L8KDRKQCLcB/s320/architecture.jpg)
 #3. Project Approachs#
 Spiral
